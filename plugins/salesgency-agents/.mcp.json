@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "salesgency": {
+      "type": "http",
+      "url": "https://salesgency.com/api/mcp"
+    }
+  }
+}
