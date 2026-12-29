@@ -1,26 +1,22 @@
 ---
 name: core-signal-detection
-description: Search current industry and employer job pages for relevant events.
+description: Date-check and de-duplicate buying signals such as hiring, funding or leadership changes into a review queue.
 ---
 
 # Signal Detection
 
+Tool: `gtm_signal_detection`
 
-## Instructions
-Search current industry and employer job pages for relevant events. Optionally supply one bounded Exa Search Lite discovery result after free-tier approval. Match the employer, source, exact title and publication date. Dedupe account, signal type, source and date. A candidate event within 30 days queues human verification; stale, future, undated or ungrounded signals hold.
+## Input
+- `query` (required)
+- `signals` (up to 20): `kind`, `title`, `url`, `excerpt`, `publishedDate` (YYYY-MM-DD). The `excerpt` should contain the title text exactly as published.
 
-## Output
-Look for `signals` in the tool result. Preserve holds and source links.
+## Result
+- `REVIEW_DATE_AND_PUBLISHER`: dated within 30 days; a person should confirm the date and publisher.
+- `HOLD_TITLE_NOT_IN_EXCERPT`, `HOLD_UNDATED`, `HOLD_STALE_OR_FUTURE`: report the hold and why.
 
-## Gate
-Do not infer buying intent or write a task into a CRM.
+A signal is not proof of buying intent. Nothing is written to a CRM.
 
-## Description
+## Access
 
-Search current industry and employer job pages for relevant events.
-
-## Tools
-
-- gtm_signal_detection
-
-Use this tool on the product's existing authenticated MCP connection. Report all holds. Caller-supplied excerpts are not independently verified by this tool. If Exa is not enabled, pass publisher/search candidates manually; never place account data or emails in a provider query. For the last step, keep sequence enrollment blocked and ask an authorized human to review the exact materials.
+Needs the SalesGency All Tools Plan ($19.99 a month, 200 agent runs a month): https://www.salesgency.com/membership. If the tool asks for a key or sign-in, say so plainly and send the user to https://salesgency.com/claude for the connection steps. Never ask them to paste a key into the chat. Do not make up a result in place of the tool.

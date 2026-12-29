@@ -1,26 +1,20 @@
 ---
 name: core-contact-enrichment
-description: Search named buyer roles, confirm employer and role on a current company page, show indexed profile links only as navigation, and run one public DNS MX query per domain.
+description: Check named buyer roles against public pages and whether a company domain accepts mail. Does not find or verify individual email addresses.
 ---
 
-# Contact Enrichment
+# Contact Check
 
+Tool: `gtm_contact_enrichment`
 
-## Instructions
-Search named buyer roles, confirm employer and role on a current company page, show indexed profile links only as navigation, and run one public DNS MX query per domain.
+## Input
+- `domain` (required)
+- `contacts` (required, up to 12): `name`, `role`, `source` (an HTTPS page that shows the person in that role)
+- `checkMx` (optional): one DNS lookup for the domain's mail records
 
-## Output
-Look for `roles / mx` in the tool result. Preserve holds and source links.
+## Result
+`REVIEW_PUBLIC_ROLE_SOURCE` means a person should open the source and confirm it. A domain mail record does not mean any mailbox exists. Never guess or print an email address.
 
-## Gate
-Domain MX is not mailbox verification. Never generate or expose an address in GTM Core, probe SMTP, or use a paid verifier.
+## Access
 
-## Description
-
-Search named buyer roles, confirm employer and role on a current company page, show indexed profile links only as navigation, and run one public DNS MX query per domain.
-
-## Tools
-
-- gtm_contact_enrichment
-
-Use this tool on the product's existing authenticated MCP connection. Report all holds. Caller-supplied excerpts are not independently verified by this tool. If Exa is not enabled, pass publisher/search candidates manually; never place account data or emails in a provider query. For the last step, keep sequence enrollment blocked and ask an authorized human to review the exact materials.
+Needs the SalesGency All Tools Plan ($19.99 a month, 200 agent runs a month): https://www.salesgency.com/membership. If the tool asks for a key or sign-in, say so plainly and send the user to https://salesgency.com/claude for the connection steps. Never ask them to paste a key into the chat. Do not make up a result in place of the tool.

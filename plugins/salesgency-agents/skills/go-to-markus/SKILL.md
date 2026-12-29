@@ -22,8 +22,6 @@ Call the MCP tool `run_go_to_markus` with:
 - `prompt` (required): the job, in one or two sentences. Mention the runner (n8n or Make) and the CRM/sending tools if they matter.
 - Optional `company`, `offer`, `icp` overrides.
 
-If the tool answers that an MCP key is required, point the user to https://salesgency.com/plugins.
-
 ## How to present the result
 
 - The spec: trigger, numbered steps, node list, human gates, test plan.
@@ -46,3 +44,7 @@ Use the matching skill for the job. Specs and drafts only.
 ## Style
 
 Exact and testable. A good spec can be built from without a meeting. No step hand-waves with "integrate as needed"; each step names the system it touches.
+
+## Access
+
+Needs the SalesGency All Tools Plan ($19.99 a month, 200 agent runs a month): https://www.salesgency.com/membership. If the tool asks for a key or sign-in, say so plainly and send the user to https://salesgency.com/claude for the connection steps. Never ask them to paste a key into the chat. Do not make up a result in place of the tool.

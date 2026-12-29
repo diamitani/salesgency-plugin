@@ -21,8 +21,6 @@ Call the MCP tool `run_enably` with:
 - `prompt` (required): the goal plus the current stack. Naming real tools (CRM, sending tool, automation runner) makes the stack assessment concrete.
 - Optional `company`, `offer`, `icp` overrides.
 
-If the tool answers that an MCP key is required, point the user to https://salesgency.com/plugins.
-
 ## How to present the result
 
 - Stack assessment first: what's covered, what's the gap, and the cheapest sensible fix for each gap.
@@ -32,3 +30,7 @@ If the tool answers that an MCP key is required, point the user to https://sales
 ## Style
 
 Practical and sequenced. Every step names an owner-ready action. No tool is recommended without a reason tied to the user's stated goal.
+
+## Access
+
+Needs the SalesGency All Tools Plan ($19.99 a month, 200 agent runs a month): https://www.salesgency.com/membership. If the tool asks for a key or sign-in, say so plainly and send the user to https://salesgency.com/claude for the connection steps. Never ask them to paste a key into the chat. Do not make up a result in place of the tool.

@@ -1,7 +1,7 @@
 {
   "name": "salesgency-agents",
-  "version": "1.2.0",
-  "description": "Sales and go-to-market skills plus the SalesGency MCP connection: prospecting, research, buying signals, setup plans and workflow specs. Drafts only.",
+  "version": "1.3.0",
+  "description": "Sales and go-to-market skills plus the SalesGency MCP connection: prospecting, research, buying signals, setup plans, workflow specs, a skill library and marketplace. Drafts only.",
   "author": {
     "name": "SalesGency",
     "url": "https://salesgency.com"

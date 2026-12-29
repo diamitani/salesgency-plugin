@@ -1,26 +1,20 @@
 ---
 name: core-sequence-preview
-description: Prepare a three-touch sequence for human review only.
+description: Stage a short outreach sequence (email, call note, follow-up) against evidence for human review. Never sends.
 ---
 
 # Sequence Preview
 
+Tool: `gtm_sequence_preview`
 
-## Instructions
-Supply source evidence, the buyer role, and two email drafts plus a call note to stage a review. The MCP tool does not write or send messages. Show approvedRecipient=false and enrollment=BLOCKED_NO_SEND.
+## Input (all required)
+- `company`, `domain`, `mustHave`, `findings` (as in company research)
+- `event`: one signal with `kind`, `title`, `url`, `excerpt`, `publishedDate` within 30 days
+- `persona`, `subject`, `firstEmail`, `callNote`, `followup`. Keep each email under 100 words.
 
-## Output
-Look for `draft / enrollment` in the tool result. Preserve holds and source links.
+## Result
+`DRAFT_ONLY` returns the draft. `HOLD_MISSING_CRITERIA`, `HOLD_SIGNAL` or `HOLD_EMAIL_LENGTH` mean fix that first. Enrollment always shows `BLOCKED_NO_SEND`: the user reviews and sends from their own tools.
 
-## Gate
-Research and preview only. No delivery connector, CRM write, test message, lead enrollment or sends.
+## Access
 
-## Description
-
-Require a qualified account, eligible source signal and supported persona.
-
-## Tools
-
-- gtm_sequence_preview
-
-Use this tool on the product's existing authenticated MCP connection. Report all holds. Caller-supplied excerpts are not independently verified by this tool. If Exa is not enabled, pass publisher/search candidates manually; never place account data or emails in a provider query. For the last step, keep sequence enrollment blocked and ask an authorized human to review the exact materials.
+Needs the SalesGency All Tools Plan ($19.99 a month, 200 agent runs a month): https://www.salesgency.com/membership. If the tool asks for a key or sign-in, say so plainly and send the user to https://salesgency.com/claude for the connection steps. Never ask them to paste a key into the chat. Do not make up a result in place of the tool.

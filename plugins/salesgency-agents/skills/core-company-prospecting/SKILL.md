@@ -1,26 +1,20 @@
 ---
 name: core-company-prospecting
-description: Start from a reviewed target list and run industry plus footprint searches.
+description: Build a de-duplicated list of candidate accounts from a public search query or from candidate pages the user supplies.
 ---
 
 # Company Prospecting
 
+Tool: `gtm_company_prospecting`
 
-## Instructions
-Start from a reviewed target list and run industry plus footprint searches. Map search results to company-owned domains and candidate official source URLs. Keep prospects as candidates until company research passes.
+## Input
+- `query` (required): a public search such as "warehouse software companies hiring SDRs". No names of private people or email addresses.
+- `candidates` (optional, up to 20): `url`, `title`, `publishedDate`.
+- `searchWithExa` (optional): if the result says `EXA_NOT_ENABLED`, find pages with your own web search and pass them as `candidates`.
 
-## Output
-Look for `candidates` in the tool result. Preserve holds and source links.
+## Result
+`candidates` are discovery leads, not qualified accounts. Say so, keep the links, and suggest company research as the next step.
 
-## Gate
-A search hit is discovery, not proof. This demonstration does not automatically add arbitrary search hits to the list.
+## Access
 
-## Description
-
-Start from a reviewed target list and run industry plus footprint searches.
-
-## Tools
-
-- gtm_company_prospecting
-
-Use this tool on the product's existing authenticated MCP connection. Report all holds. Caller-supplied excerpts are not independently verified by this tool. If Exa is not enabled, pass publisher/search candidates manually; never place account data or emails in a provider query. For the last step, keep sequence enrollment blocked and ask an authorized human to review the exact materials.
+Needs the SalesGency All Tools Plan ($19.99 a month, 200 agent runs a month): https://www.salesgency.com/membership. If the tool asks for a key or sign-in, say so plainly and send the user to https://salesgency.com/claude for the connection steps. Never ask them to paste a key into the chat. Do not make up a result in place of the tool.

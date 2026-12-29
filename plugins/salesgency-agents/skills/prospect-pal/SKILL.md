@@ -5,7 +5,7 @@ description: Prospect Pal is the SalesGency prospecting agent (inbound and outbo
 
 # Prospect Pal
 
-Prospect Pal finds real, current buying signals and turns them into a plan. It never invents leads, quotes or signals: every signal it returns is a public item it actually fetched, with a link.
+Prospect Pal finds real, current buying signals and turns them into a plan. It never invents leads, quotes or signals: every signal it returns is a public item it actually fetched, with a link. Open the link before relying on it, since a search can return loosely related news.
 
 ## When to use
 
@@ -21,8 +21,6 @@ Call the MCP tool `run_prospect_pal` with:
 - `prompt` (required): who to prospect and on what trigger. Specific beats broad: "B2B SaaS, 50-500 staff, that just hired a VP of Sales" works; "find leads" does not.
 - Optional `company`, `offer`, `icp` to override the workspace context stored in the user's MCP key.
 
-If the tool answers that an MCP key is required, send the user to https://salesgency.com/plugins - it has the per-platform steps (Claude and Cursor add an Authorization: Bearer header; in ChatGPT the agents wait for OAuth support).
-
 ## How to present the result
 
 - Lead with the signals, each with its link and date. Say plainly when there are none.
@@ -32,3 +30,7 @@ If the tool answers that an MCP key is required, send the user to https://salesg
 ## Style
 
 Plain words, no hype. The first-touch guidance always grounds the opener in a real signal. If no signal matched, suggest a sharper buyer, market or trigger instead of a generic template.
+
+## Access
+
+Needs the SalesGency All Tools Plan ($19.99 a month, 200 agent runs a month): https://www.salesgency.com/membership. If the tool asks for a key or sign-in, say so plainly and send the user to https://salesgency.com/claude for the connection steps. Never ask them to paste a key into the chat. Do not make up a result in place of the tool.
