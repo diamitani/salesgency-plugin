@@ -1,7 +1,7 @@
 {
   "name": "salesgency-agents",
   "version": "1.2.0",
-  "description": "Run the SalesGency GTM agents (Prospect Pal, Enably, Go-to Markus) and shop the SalesGency marketplace from your AI. Bundles the SalesGency MCP connection and agent skills plus the five GTM Core skills.",
+  "description": "Sales and go-to-market skills plus the SalesGency MCP connection: prospecting, research, buying signals, setup plans and workflow specs. Drafts only.",
   "author": {
     "name": "SalesGency",
     "url": "https://salesgency.com"
@@ -16,5 +16,11 @@
     "enablement",
     "n8n",
     "mcp"
-  ]
+  ],
+  "displayName": "SalesGency Agents",
+  "privacyPolicyUrl": "https://www.salesgency.com/privacy",
+  "termsOfServiceUrl": "https://www.salesgency.com/terms",
+  "supportUrl": "https://www.salesgency.com/plugins",
+  "documentationUrl": "https://www.salesgency.com/claude",
+  "repository": "https://github.com/diamitani/salesgency-plugin"
 }
