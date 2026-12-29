@@ -1,0 +1,15 @@
+{
+  "name": "salesgency",
+  "description": "SalesGency sales and go-to-market skills.",
+  "owner": {
+    "name": "SalesGency"
+  },
+  "plugins": [
+    {
+      "name": "salesgency-agents",
+      "source": "./plugins/salesgency-agents",
+      "description": "Sales and GTM agents and skills for prospecting, research, signals and outreach drafts.",
+      "category": "sales"
+    }
+  ]
+}
